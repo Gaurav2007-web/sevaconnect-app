@@ -11,7 +11,7 @@
 
 ## 🚀 Live Links & Demo
 - **Live Application (AWS Amplify):** *[Updating upon AWS account activation]*
-- **Demo Video (YouTube):** *[Add YouTube Unlisted Link]*
+- **Demo Video (YouTube):** [Watch SevaConnect Demo](https://youtu.be/mo3oP2XKcic)
 - **GitHub Repository:** [Gaurav2007-web/sevaconnect-app](https://github.com/Gaurav2007-web/sevaconnect-app)
 
 ---
