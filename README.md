@@ -10,7 +10,7 @@
 ---
 
 ## 🚀 Live Links & Demo
-- **Live Application (AWS Amplify):** *[Updating upon AWS account activation]*
+- **Live Application (AWS Amplify):** [https://main.d2xijtshkelpfh.amplifyapp.com](https://main.d2xijtshkelpfh.amplifyapp.com)
 - **Demo Video (YouTube):** [Watch SevaConnect Demo](https://youtu.be/mo3oP2XKcic)
 - **GitHub Repository:** [Gaurav2007-web/sevaconnect-app](https://github.com/Gaurav2007-web/sevaconnect-app)
 
