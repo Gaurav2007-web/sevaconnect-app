@@ -1,53 +1,29 @@
-# 🛠️ SevaConnect — Hyperlocal Home Services Marketplace
+@'
+# SevaConnect — AI-Powered Hyperlocal Home Services Platform
 
-[![AWS Amplify](https://img.shields.io/badge/Hosted_on-AWS_Amplify-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)](https://aws.amazon.com/amplify/)
-[![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
-[![Vite](https://img.shields.io/badge/Vite-Fast_Build-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
-[![Hackathon](https://img.shields.io/badge/AWS_Builder_Center-Commercial_Potential-232F3E?style=for-the-badge)](https://community.aws/)
+**Hackathon Category:** `#commercial-potential` (AWS Builder Center)  
+**Live App (AWS Amplify):** https://main.d2xijtshkelpfh.amplifyapp.com  
+**Demo Video:** https://youtu.be/nf82NjPCeA4  
+**GitHub Repository:** https://github.com/Gaurav2007-web/sevaconnect-app  
 
-**SevaConnect** is a hyperlocal on-demand home services marketplace built for the **AWS Builder Center: Amplify Your Ideas Hackathon** under the **Commercial Potential (`#commercial-potential`)** category. It bridges the trust, discovery, and pricing-transparency gap between households in Tier-2/Tier-3 Indian cities and verified local service technicians.
+## Overview
+SevaConnect connects households in Tier-2 and Tier-3 Indian cities with verified local technicians using a transparent **₹50 flat platform convenience fee**—eliminating high middleman commissions, unverified service quality, and emergency booking delays.
 
----
+## Commercial & AI Features
+- **Smart AI Problem Diagnosis & Pro Matching:** Describe any household issue in natural language to get instant fault estimates and matched local professionals.
+- **60-Min Emergency Express & Dynamic Surge Pricing:** Priority dispatch for urgent repairs with real-time slot pricing.
+- **Promo Code Engine (`FIRST50`) & GST Invoice Generator:** Instant discount validation and downloadable/printable customer receipts.
+- **4-Digit Service OTP & One-Click WhatsApp Confirmation:** End-to-end job verification and instant customer booking alerts.
+- **Live Revenue Analytics & Partner Onboarding:** Real-time GMV/commission tracking and instant technician registration ("Join as Pro").
 
-## 🚀 Live Links & Demo
-- **Live Application (AWS Amplify):** [https://main.d2xijtshkelpfh.amplifyapp.com](https://main.d2xijtshkelpfh.amplifyapp.com)
-- **Demo Video (YouTube):** [Watch SevaConnect Demo](https://youtu.be/mo3oP2XKcic)
-- **GitHub Repository:** [Gaurav2007-web/sevaconnect-app](https://github.com/Gaurav2007-web/sevaconnect-app)
+## Tech Stack
+- **Frontend:** React, Vite, TypeScript, Tailwind CSS
+- **Cloud & Hosting:** AWS Amplify Hosting & AWS Amplify Gen 2 Data Schema
+'@ | Set-Content -Path "README.md" -Encoding UTF8
 
----
+$lines = Get-Content "README.md" | Where-Object { $_.Trim() -ne "@'" -and $_.Trim() -ne "'@" -and -not $_.Trim().StartsWith("'@ |") }
+[System.IO.File]::WriteAllLines((Resolve-Path "README.md"), $lines)
 
-## 💡 Problem & Commercial Solution
-
-### The Problem
-In Tier-2 and Tier-3 cities (such as Bhopal, Indore, and Jabalpur), finding verified electricians, plumbers, AC technicians, and carpenters relies heavily on unorganized word-of-mouth referrals—leading to unpredictable pricing, delayed arrivals, and zero accountability.
-
-### The SevaConnect Business Model (Unit Economics)
-SevaConnect is designed with a clear, self-sustaining B2C + B2B revenue engine:
-1. **Zero-Upfront B2B Partner Onboarding:** Local artisans join the platform free of cost via the **Join as Pro** portal, eliminating onboarding friction.
-2. **Transparent Per-Booking Commission:** Every completed service booking applies a flat **₹50 platform convenience/commission fee** alongside the technician's upfront base visiting charge.
-3. **Live Commercial Metrics Dashboard:** The platform dynamically tracks verified professionals, active service bookings, and real-time platform revenue generated.
-
----
-
-## ✨ Core Features
-- **City & Category Discovery:** Instant search by city and category filtering across *Electrician, Plumber, AC Repair, Carpenter,* and *Home Cleaning*.
-- **Instant Slot Booking:** Interactive booking modal with transparent fee breakdown (Base Visiting Charge + ₹50 Platform Fee), address input, and date/time slot selection.
-- **Real-Time Bookings Dashboard (`My Bookings`):** Live status tracking of confirmed service appointments with automatic revenue updates.
-- **Partner Onboarding Portal (`Join as Pro`):** Self-service registration form that immediately publishes new verified technicians into the live marketplace.
-
----
-
-## 🏗️ Tech Stack & AWS Architecture
-- **Frontend:** React, Vite, Lucide Icons, Responsive Custom CSS
-- **Cloud Hosting & CI/CD:** AWS Amplify Hosting connected directly to GitHub (`main` branch) for automated builds and global CDN delivery
-- **Monthly Operating Cost:** **$0.00/month** (AWS Amplify Free Tier: 1,000 build minutes & 15 GB bandwidth/month)
-
----
-
-## 💻 Run Locally
-
-```bash
-git clone [https://github.com/Gaurav2007-web/sevaconnect-app.git](https://github.com/Gaurav2007-web/sevaconnect-app.git)
-cd sevaconnect-app
-npm install
-npm run dev
+git add README.md
+git commit -m "Update README with new demo video and commercial features"
+git push origin main
