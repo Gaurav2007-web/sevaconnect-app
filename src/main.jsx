@@ -1,4 +1,3 @@
-@'
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { Amplify } from 'aws-amplify';
@@ -16,4 +15,3 @@ createRoot(document.getElementById('root')).render(
     <App isCloudConnected={Boolean(config)} />
   </StrictMode>
 );
-'@ | Set-Content -Path "src\main.jsx" -Encoding UTF8

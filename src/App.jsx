@@ -1,4 +1,3 @@
-@'
 import React, { useState, useEffect } from 'react';
 import { generateClient } from 'aws-amplify/data';
 import {
@@ -767,4 +766,3 @@ export default function App({ isCloudConnected = false }) {
     </div>
   );
 }
-'@ | Set-Content -Path "src\App.jsx" -Encoding UTF8
