@@ -1,3 +1,4 @@
+﻿import AwsCloudPanel from './AwsCloudPanel.jsx';
 import React, { useState, useEffect } from 'react';
 import { generateClient } from 'aws-amplify/data';
 import {
@@ -374,6 +375,7 @@ export default function App({ isCloudConnected = false }) {
           </button>
         </div>
       </nav>
+      <AwsCloudPanel isCloudConnected={isCloudConnected} />
 
       {/* Hero Section */}
       <header className="hero">
@@ -766,3 +768,4 @@ export default function App({ isCloudConnected = false }) {
     </div>
   );
 }
+
